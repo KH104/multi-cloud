@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+
+# Data and local artifacts
+/data/*.db
+/data/*.sqlite
+/data/*.sqlite3
+/data/*.jsonl
+
+# Streamlit
+.streamlit/
+
+# OS/editor
+.DS_Store
+.vscode/
